@@ -14,6 +14,8 @@ Technology, engineering, AI, biotechnology and sustainability are shared enabler
 - [MYD-INC-001 — Feasibility and funding register](MYD-INC-001_Mayiladuthurai_Incubation_Feasibility.md): initial desktop study; historical initial sector grouping superseded by MYD-INC-009.
 - [MYD-INC-009 — Strategic design decisions](MYD-INC-009_MIIC_Strategic_Design_Decisions.md): current strategic baseline, funding priority, revenue engine, CAPEX and institutional model.
 
+- [MYD-INC-010 — Public funding first roadmap](MYD-INC-010_Public_Funding_First_Roadmap.md): lean Section 8 formation, government/public funding waterfall, 90-day execution plan and go/no-go gates.
+
 ## Next workstreams
 - Sector opportunity and primary market research.
 - Stakeholder engagement and host institution assessment.
