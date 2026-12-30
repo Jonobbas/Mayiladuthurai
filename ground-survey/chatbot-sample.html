@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MIIC survey chatbot sample</title>
+<meta name="claude:search" content="A clickable sample of a survey chatbot for people who run or want to start a business. Asks one question at a time in Tamil or English, with buttons, typed answers, skip and back, then shows the answers. Looks like a phone chat. Nothing is saved or sent.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#0b5d6b,#062f37);--on:#fff;--chat:light-dark(#eef4f1,#0f1f22);--bot:light-dark(#fff,#1d3236);--ink:light-dark(#10282c,#e8f2f0);--me:light-dark(#ffd36b,#8a5a00);--mi:light-dark(#2b1d00,#fff);--line:light-dark(#7d989b,#5c7a7e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--on);font:16px/1.5 "Noto Sans Tamil","Noto Sans",system-ui,sans-serif}
+main{height:100%;max-width:640px;margin:auto;display:flex;flex-direction:column;padding:12px 16px}
+header{display:flex;gap:12px;align-items:center;justify-content:space-between;padding-bottom:10px}
+h1{font-size:20px;line-height:1.2;margin:0}header p{margin:2px 0 0;font-size:14px}
+#log{flex:1;overflow-y:auto;background:var(--chat);color:var(--ink);border-radius:14px 14px 0 0;padding:16px;display:flex;flex-direction:column;gap:10px}
+#log div{flex:none;max-width:86%;padding:10px 14px;border-radius:14px;overflow-wrap:anywhere;white-space:pre-line}
+#log .b{background:var(--bot);align-self:flex-start;border-bottom-left-radius:3px}
+#log .m{background:var(--me);color:var(--mi);align-self:flex-end;border-bottom-right-radius:3px}
+#ask{background:var(--chat);color:var(--ink);border-radius:0 0 14px 14px;padding:12px 16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;max-height:48%;overflow-y:auto}
+button{font:inherit;min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--line);background:var(--bot);color:var(--ink);cursor:pointer}
+button.go{background:#0b5d6b;color:#fff;border-color:#0b5d6b}
+button.t{border-color:transparent;background:none;text-decoration:underline}
+input{font:inherit;flex:1 1 200px;min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--line);background:var(--bot);color:var(--ink)}
+:focus-visible{outline:3px solid #ff8a3d;outline-offset:2px}
+form{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+</style></head><body><main>
+<header><div><h1>MIIC</h1><p id="note"></p></div><button id="lang" type="button"></button></header>
+<div id="log" role="log" aria-live="polite"></div><div id="ask"></div></main>
+<script>{
+const T = (ta, en) => ({ta, en});
+const Q = [
+{id:'ok', must:1, q:T('வணக்கம்! இது ஒரு தானியங்கி உரையாடல். மயிலாடுதுறையில் தொழில் செய்பவர்களுக்கும், தொழில் தொடங்க விரும்புபவர்களுக்கும் என்ன தேவை என்பதை ஒரு உள்ளூர் குழு அறிய விரும்புகிறது.\n\nநாங்கள் அரசு சார்பில் பேசவில்லை. இது கடன் அல்லது மானிய விண்ணப்பம் அல்ல. எந்தக் கேள்வியையும் தவிர்க்கலாம்.\n\nஉங்களுக்கு 18 வயது நிறைவடைந்து, பதிலளிக்கச் சம்மதமா?', 'Hello! This is an automated chat. A local team wants to learn what people who run or want to start a business in Mayiladuthurai need.\n\nWe are not from the government, and this is not a loan or grant application. You can skip any question.\n\nAre you 18 or older, and do you agree to answer?'), o:[T('ஆம், சம்மதம்','Yes, I agree'), T('இல்லை','No')]},
+{id:'block', q:T('நீங்கள் எந்த ஒன்றியம்?','Which block are you in?'), o:[T('மயிலாடுதுறை','Mayiladuthurai'),T('குத்தாலம்','Kuthalam'),T('சீர்காழி','Sirkali'),T('கொள்ளிடம்','Kollidam'),T('செம்பனார்கோயில்','Sembanarkoil')]},
+{id:'sector', q:T('உங்கள் தொழில் அல்லது யோசனை எந்தத் துறை?','Which sector is your business or idea in?'), o:[T('மீன்பிடி','Fishing'),T('விவசாயம், உணவு','Farm and food'),T('சுற்றுலா, ஆன்மிகப் பயணம்','Tourism and pilgrimage'),T('கிராமத் தொழில்','Village industry'),T('மற்றவை','Other')]},
+{id:'path', must:1, q:T('எது உங்களுக்குப் பொருந்தும்?','Which fits you?'), o:[T('ஏற்கனவே தொழில் செய்கிறேன்','I already run a business'),T('ஒரு யோசனை இருக்கிறது','I have an idea')]},
+{id:'b1', p:0, q:T('கடந்த 12 மாதங்களில் அதிகம் சிரமம் தந்த பிரச்சினை எது? என்ன நடந்தது?','Which problem troubled you most in the past 12 months? What happened?')},
+{id:'b2', p:0, q:T('அதனால் கடந்த ஆண்டு சுமார் எவ்வளவு இழப்பு?','About how much did it cost you last year?'), o:[T('₹10,000-க்குக் கீழ்','Below ₹10,000'),T('₹10,000–50,000','₹10,000–50,000'),T('₹50,000–2 லட்சம்','₹50,000–2 lakh'),T('₹2 லட்சத்துக்கு மேல்','Above ₹2 lakh'),T('தெரியாது','Don’t know')]},
+{id:'b3', p:0, q:T('அதைச் சரிசெய்ய இதுவரை என்ன செய்தீர்கள்?','What have you done to fix it so far?')},
+{id:'c1', p:1, q:T('எந்தப் பிரச்சினையைத் தீர்க்க விரும்புகிறீர்கள்? அது யாருக்கு இருக்கிறது?','What problem do you want to solve, and who has it?')},
+{id:'c2', p:1, q:T('இதுவரை என்ன செய்திருக்கிறீர்கள்?','What have you done so far?'), o:[T('யோசித்தது மட்டும்','Only thought about it'),T('வாடிக்கையாளர்களிடம் பேசினேன்','Spoke to customers'),T('மாதிரி செய்தேன்','Made a sample'),T('விற்றிருக்கிறேன்','Sold something')]},
+{id:'c3', p:1, q:T('அடுத்த படிக்குப் போக எது தடையாக இருந்தது?','What stopped you from taking the next step?'), o:[T('பணம்','Money'),T('திறன்','Skill'),T('இயந்திரம், ஆய்வகம்','Machine or lab'),T('வாங்குபவர்கள்','Finding buyers'),T('உரிமம், ஆவணங்கள்','Papers and licences'),T('நேரம்','Time')]},
+{id:'need', q:T('இவற்றில் ஒன்று மட்டும் அருகில் கிடைத்தால், முதலில் எதைப் பயன்படுத்துவீர்கள்?','If only one of these were available nearby, which would you use first?'), o:[T('அனுபவசாலியின் ஆலோசனை','Advice from an experienced person'),T('கடன், திட்ட உதவி','Help with loans and schemes'),T('பொது இயந்திரங்கள்','Shared machines'),T('பரிசோதனை, பேக்கிங்','Testing and packaging'),T('வாங்குபவர்களைக் கண்டறிதல்','Finding buyers'),T('பயிற்சி','Training')]},
+{id:'far', q:T('அதற்காக எவ்வளவு தூரம் வருவீர்கள்?','How far would you travel for it?'), o:[T('ஊருக்குள்','Within the village'),T('10 கி.மீ. வரை','Up to 10 km'),T('25 கி.மீ. வரை','Up to 25 km'),T('அதற்கு மேல்','Further')]}
+];
+const U = {note:T('மாதிரி மட்டும். பதில்கள் சேமிக்கப்படாது, அனுப்பப்படாது.','Sample only. Answers are not saved or sent.'), skip:T('தவிர்க்க','Skip'), back:T('பின்செல்ல','Back'), send:T('அனுப்பு','Send'), ph:T('பதிலை எழுதவும்','Type your answer'), again:T('மீண்டும் தொடங்கு','Start again'), bye:T('பரவாயில்லை. நேரம் ஒதுக்கியதற்கு நன்றி.','That is fine. Thank you for your time.'), end:T('நன்றி! உங்கள் பதில்கள்:','Thank you! Your answers:')};
+let L = 'ta', A = [];
+const el = i => document.getElementById(i);
+const find = id => Q.find(q => q.id === id);
+const say = a => a.skip ? U.skip[L] : a.o != null ? find(a.id).o[a.o][L] : a.t;
+function next() {
+  if (A[0] && A[0].o === 1) return null;
+  const p = A.find(a => a.id === 'path');
+  return Q.find(q => !A.some(a => a.id === q.id) && (q.p == null || (p && p.o === q.p)));
+}
+function bub(c, t) { const d = document.createElement('div'); d.className = c; d.textContent = t; el('log').append(d); }
+function btn(t, f, c) { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.className = c || ''; b.onclick = f; return b; }
+function add(a) { A.push(a); draw(); }
+function draw() {
+  document.documentElement.lang = L;
+  el('note').textContent = U.note[L];
+  el('lang').textContent = L === 'ta' ? 'English' : 'தமிழ்';
+  el('log').replaceChildren(); el('ask').replaceChildren();
+  for (const a of A) { bub('b', find(a.id).q[L]); bub('m', say(a)); }
+  const q = next(), k = el('ask');
+  if (q) {
+    bub('b', q.q[L]);
+    if (q.o) q.o.forEach((o, i) => k.append(btn(o[L], () => add({id:q.id, o:i}))));
+    else {
+      const f = document.createElement('form'), i = document.createElement('input');
+      i.id = 'answer'; i.maxLength = 500; i.placeholder = U.ph[L]; i.autocomplete = 'off'; i.setAttribute('aria-label', q.q[L]);
+      const s = btn(U.send[L], null, 'go'); s.type = 'submit';
+      f.append(i, s);
+      f.onsubmit = e => { e.preventDefault(); const t = i.value.trim(); if (t) add({id:q.id, t}); };
+      k.append(f);
+    }
+    if (!q.must) k.append(btn(U.skip[L], () => add({id:q.id, skip:1}), 't'));
+  } else {
+    bub('b', A[0].o === 1 ? U.bye[L] : U.end[L] + '\n\n' + A.slice(1).map(a => '• ' + say(a)).join('\n'));
+    k.append(btn(U.again[L], () => { A = []; draw(); }, 'go'));
+  }
+  if (A.length) k.append(btn(U.back[L], () => { A.pop(); draw(); }, 't'));
+  el('log').scrollTop = el('log').scrollHeight;
+}
+el('lang').onclick = () => { L = L === 'ta' ? 'en' : 'ta'; draw(); };
+const h = window.claude?.hot;
+h?.snapshot?.(() => ({L, A}));
+const start = d => { if (d?.A) { L = d.L; A = d.A; } draw(); };
+if (h?.ready) h.ready(start); else start(h?.data);
+}</script></body></html>
