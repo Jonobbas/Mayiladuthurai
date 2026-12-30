@@ -20,6 +20,8 @@ Technology, engineering, AI, biotechnology and sustainability are shared enabler
 
 - [MYD-INC-012 — Native institutional and business partner register](MYD-INC-012_Native_Institutional_and_Business_Partner_Register.md): district-origin/HQ filter, native jewellery and textiles, Adheenams, trusts, chit companies and permitted temple partnerships; evidence and verification gates.
 
+- [MYD-INC-013 — Governance, staffing, inclusion and district research](MYD-INC-013_Governance_Staffing_Inclusion_and_District_Research.md): board, executive and advisory roles, inclusive institution collaboration, staged salaries, district research design and textile market expansion.
+
 ## Next workstreams
 - Sector opportunity and primary market research.
 - Stakeholder engagement and host institution assessment.
