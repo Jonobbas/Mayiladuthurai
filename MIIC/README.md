@@ -16,6 +16,8 @@ Technology, engineering, AI, biotechnology and sustainability are shared enabler
 
 - [MYD-INC-010 — Public funding first roadmap](MYD-INC-010_Public_Funding_First_Roadmap.md): lean Section 8 formation, government/public funding waterfall, 90-day execution plan and go/no-go gates.
 
+- [MYD-INC-011 — District coalition and impact programme](MYD-INC-011_District_Coalition_and_Impact_Programme.md): Adheenams, local business prospects, partner incentives, governance, research revenue and staged impact targets for 2027.
+
 ## Next workstreams
 - Sector opportunity and primary market research.
 - Stakeholder engagement and host institution assessment.
