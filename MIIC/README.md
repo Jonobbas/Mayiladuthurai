@@ -18,6 +18,8 @@ Technology, engineering, AI, biotechnology and sustainability are shared enabler
 
 - [MYD-INC-011 — District coalition and impact programme](MYD-INC-011_District_Coalition_and_Impact_Programme.md): Adheenams, local business prospects, partner incentives, governance, research revenue and staged impact targets for 2027.
 
+- [MYD-INC-012 — Native institutional and business partner register](MYD-INC-012_Native_Institutional_and_Business_Partner_Register.md): district-origin/HQ filter, native jewellery and textiles, Adheenams, trusts, chit companies and permitted temple partnerships; evidence and verification gates.
+
 ## Next workstreams
 - Sector opportunity and primary market research.
 - Stakeholder engagement and host institution assessment.
