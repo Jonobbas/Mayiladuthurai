@@ -1,6 +1,6 @@
 # Questionnaire in Tamil and English
 
-Ask part A and part D of everyone. Ask part B of people who already earn from a business, farm, boat or craft, and part C of people with an idea or an early start.
+Ask part A and part D of everyone. Ask part B of people who already earn from a business, farm, boat or craft, and part C of people with an idea or an early start. Part R, on a reading room, is optional and takes about three minutes.
 
 The Tamil is a first draft by Claude. A local Tamil speaker should read it aloud and correct it before the trial.
 
@@ -49,6 +49,23 @@ The Tamil is a first draft by Claude. A local Tamil speaker should read it aloud
 | C4 | இதுவரை எவ்வளவு சொந்தப் பணம் செலவு செய்தீர்கள்? | How much of your own money have you spent on it? | None, below ₹10,000, ₹10,000–1 lakh, above ₹1 lakh |
 | C5 | அடுத்த படிக்குப் போக எது தடையாக இருந்தது? | What stopped you from taking the next step? | Money, skill, machine or lab, finding buyers, family, papers and licences, time, other |
 | C6 | கடைசியாக யாரிடம் உதவி கேட்டீர்கள்? அவர்கள் என்ன செய்தார்கள்? | Who did you last ask for help? What did they do? | Open |
+
+## Part R: reading room for exam aspirants (optional)
+
+Ask this only if the person, or someone in their home, is preparing for a government exam or did so in the past two years. Count these answers separately from the business answers.
+
+**Say first, in Tamil:** அரசுத் தேர்வுகளுக்குத் தயாராகுபவர்களுக்காகப் புத்தகங்கள், கணினி, இணைய வசதியுடன் ஒரு படிப்பகம் அமைக்கலாமா என்றும் யோசித்து வருகிறோம். இது இன்னும் முடிவாகவில்லை. இதைப் பற்றிச் சில கேள்விகள் கேட்கலாமா?
+
+**In English:** We are also thinking about a reading room with books, computers and internet for people preparing for government exams. It is not decided yet. May I ask a few questions about it?
+
+| No. | Tamil | English | Answers |
+| --- | --- | --- | --- |
+| R1 | எந்தத் தேர்வுக்குத் தயாராகிறீர்கள், அல்லது தயாரானீர்கள்? | Which exam are you preparing for, or did you prepare for? | UPSC, TNPSC, SSC, banking, railways, teacher or police recruitment, other. Mark if it is a family member |
+| R2 | இப்போது பெரும்பாலும் எங்கே படிக்கிறீர்கள்? அங்கே என்ன சிரமம்? | Where do you mostly study now? What is difficult there? | Home, library, coaching centre, friend’s place, other, then open |
+| R3 | வீட்டில் படிக்கப் பயன்படுத்தக் கணினியும் இணையமும் இருக்கிறதா? | Do you have a computer and internet at home that you can use to study? | Both, computer only, phone internet only, neither |
+| R4 | அருகில் ஒரு படிப்பகம் இருந்தால், வாரத்தில் எத்தனை நாட்கள் வருவீர்கள்? எந்த நேரம் வசதி? | If there were a reading room nearby, how many days a week would you come? Which hours suit you? | Would not come, 1–2, 3–5, 6–7 days. Early morning, daytime, evening, night |
+| R5 | கடந்த மாதம் தேர்வுப் பயிற்சிக்கும் புத்தகங்களுக்கும் எவ்வளவு செலவு செய்தீர்கள்? | How much did you spend last month on exam coaching and books? | Nothing, below ₹500, ₹500–2,000, above ₹2,000 |
+| R6 | இத்தகைய படிப்பகத்துக்கு மாதம் எவ்வளவு கட்டணம் கொடுக்க முடியும்? | What could you pay each month for such a reading room? | Only if free, up to ₹200, ₹200–500, above ₹500 |
 
 ## Part D: close, everyone
 
