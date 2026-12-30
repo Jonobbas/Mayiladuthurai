@@ -40,7 +40,7 @@ MIIC இன்னும் பதிவு செய்யப்படவில�
 
 1. உங்களை அறிமுகப்படுத்தி, நோக்கத்தைச் சொல்லுங்கள்.
 2. 18 வயது நிறைவடைந்தவரா என்று கேட்டு, சம்மதம் பெறுங்கள்.
-3. சுமார் 20 நிமிடங்கள் கேள்விகளைக் கேளுங்கள். அதிகம் கேளுங்கள், குறைவாகப் பேசுங்கள்.
+3. சுமார் 25 நிமிடங்கள் கேள்விகளைக் கேளுங்கள். அதிகம் கேளுங்கள், குறைவாகப் பேசுங்கள்.
 4. அவர்கள் சொன்ன வார்த்தைகளிலேயே எழுதுங்கள்.
 5. நன்றி சொல்லி, குழுவின் தொலைபேசி எண்ணைக் கொடுங்கள்.
 
@@ -97,7 +97,7 @@ MIIC is not registered yet, and it has no government approval or funding so far.
 
 1. Introduce yourself and explain the purpose.
 2. Check that the person is 18 or older, and ask for their consent.
-3. Ask the questions for about 20 minutes. Listen more than you talk.
+3. Ask the questions for about 25 minutes. Listen more than you talk.
 4. Write the answers in the person’s own words.
 5. Thank them and leave the team’s phone number.
 

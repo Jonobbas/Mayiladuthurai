@@ -19,6 +19,8 @@ The survey should show which problems are real, costly and common, and who is re
 | Share of women, SC/ST and rural respondents reached | Inclusion sections of grant applications |
 | Spare rooms, labs and machines at institutions | Lower set-up cost |
 
+Everyone is also asked whether they prefer a government job, a private job or their own business, and why. If most prefer government jobs, that is a finding to report and not a failed survey. It would support the reading room and show what puts people off business.
+
 ## Who to meet
 
 The 80 business owners and 100 aspiring founders match the target in the earlier MIIC research. The 20 institutional interviews are added here.

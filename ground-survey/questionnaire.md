@@ -1,14 +1,14 @@
 # Questionnaire in Tamil and English
 
-Ask part A and part D of everyone. Ask part B of people who already earn from a business, farm, boat or craft, and part C of people with an idea or an early start. Part R, on a reading room, is optional and takes about three minutes.
+Ask parts A, V and D of everyone, with part V straight after part A. Ask part B of people who already earn from a business, farm, boat or craft, and part C of people with an idea or an early start. Part R, on a reading room, is optional and takes about three minutes.
 
 The Tamil is a first draft by Claude. A local Tamil speaker should read it aloud and correct it before the trial.
 
 ## Say this first
 
-**Tamil:** வணக்கம். என் பெயர் \_\_\_\_. மயிலாடுதுறையில் தொழில் செய்பவர்களுக்கும், தொழில் தொடங்க விரும்புபவர்களுக்கும் என்ன தேவை என்பதை அறிய ஒரு சிறிய உள்ளூர் குழுவாகப் பேசி வருகிறோம். தொழில் தொடங்க உதவும் ஒரு மையத்தைத் திட்டமிட இது உதவும். நாங்கள் அரசு சார்பில் வரவில்லை. இது கடனுக்கோ மானியத்துக்கோ விண்ணப்பம் அல்ல. சுமார் 20 நிமிடங்கள் ஆகும். எந்தக் கேள்வியையும் தவிர்க்கலாம்; எப்போது வேண்டுமானாலும் நிறுத்தலாம். உங்கள் பதில்களை எழுதிக்கொள்ளலாமா? அறிக்கையில் உங்கள் பெயர் வராது.
+**Tamil:** வணக்கம். என் பெயர் \_\_\_\_. மயிலாடுதுறையில் தொழில் செய்பவர்களுக்கும், தொழில் தொடங்க விரும்புபவர்களுக்கும் என்ன தேவை என்பதை அறிய ஒரு சிறிய உள்ளூர் குழுவாகப் பேசி வருகிறோம். தொழில் தொடங்க உதவும் ஒரு மையத்தைத் திட்டமிட இது உதவும். நாங்கள் அரசு சார்பில் வரவில்லை. இது கடனுக்கோ மானியத்துக்கோ விண்ணப்பம் அல்ல. சுமார் 25 நிமிடங்கள் ஆகும். எந்தக் கேள்வியையும் தவிர்க்கலாம்; எப்போது வேண்டுமானாலும் நிறுத்தலாம். உங்கள் பதில்களை எழுதிக்கொள்ளலாமா? அறிக்கையில் உங்கள் பெயர் வராது.
 
-**English:** Hello. My name is \_\_\_\_. We are a small local team learning what people who run or want to start a business in Mayiladuthurai need. It will help us plan a centre that supports new businesses. We are not from the government, and this is not an application for a loan or grant. It takes about 20 minutes. You can skip any question or stop at any time. May I write down your answers? Your name will not appear in our report.
+**English:** Hello. My name is \_\_\_\_. We are a small local team learning what people who run or want to start a business in Mayiladuthurai need. It will help us plan a centre that supports new businesses. We are not from the government, and this is not an application for a loan or grant. It takes about 25 minutes. You can skip any question or stop at any time. May I write down your answers? Your name will not appear in our report.
 
 - Go on only after a clear yes, and tick “agreed” on the form.
 - Do not interview anyone under 18.
@@ -24,6 +24,26 @@ The Tamil is a first draft by Claude. A local Tamil speaker should read it aloud
 | A4 | இப்போது என்ன வேலை அல்லது தொழில் செய்கிறீர்கள்? | What work or business do you do now? | Own business, farming, fishing, craft, job, student, at home, looking for work |
 | A5 | அது எந்தத் துறை? | Which sector is it in? | Fishing, farm and food, tourism and pilgrimage, village industry, other |
 | A6 | உங்கள் சொந்த போனில் வாட்ஸ்அப் பயன்படுத்துகிறீர்களா? | Do you use WhatsApp on your own phone? | Yes, on a shared phone, no |
+
+## Part V: views on jobs and business, everyone
+
+Ask these before any questions about business problems or the centre. Do not praise or correct an answer. Change the order in which you read the V1 choices from one interview to the next.
+
+**Say first, in Tamil:** அடுத்த சில கேள்விகள் உங்கள் கருத்தைப் பற்றியவை. இவற்றுக்குச் சரி, தவறு என்று எதுவும் இல்லை.
+
+**In English:** The next few questions are about your opinion. There are no right or wrong answers.
+
+| No. | Tamil | English | Answers |
+| --- | --- | --- | --- |
+| V1 | இவை எல்லாமே சாத்தியம் என்றால், உங்களுக்கு எதைத் தேர்ந்தெடுப்பீர்கள்? | If all of these were possible, which would you choose for yourself? | Government job, private job, own business, family’s present work, not sure |
+| V2 | அதைத் தேர்ந்தெடுக்க முக்கியக் காரணம் என்ன? | What is your main reason for that choice? | Open, then a code: steady income, higher income, respect, family wish, freedom, staying near home, serving people, other |
+| V3 | உங்கள் வீட்டில் உள்ள இளைஞர் ஒருவருக்கு உங்கள் குடும்பம் எதை விரும்பும்? | What would your family prefer for a young person at home? | Same choices as V1 |
+| V4 | அரசு வேலைக்குத் தயாராவதில் உங்களுக்கு என்ன கவலை அல்லது சிரமம் தெரிகிறது? | What worries or difficulties do you see in preparing for a government job? | Open. “None” is a valid answer |
+| V5 | சொந்தத் தொழில் தொடங்குவதில் உங்களுக்கு என்ன கவலை அல்லது சிரமம் தெரிகிறது? | What worries or difficulties do you see in starting your own business? | Open. “None” is a valid answer |
+| V6 | கடந்த 12 மாதங்களில் இவற்றில் எதைச் செய்தீர்கள்? | Which of these did you do in the past 12 months? | Applied for or wrote a government exam, applied for a private job, earned from own business or tried to start one, none. Mark all that apply |
+| V7 | இந்த மாவட்டத்திலேயே இளைஞர்கள் நன்றாகச் சம்பாதிக்க என்ன மாற வேண்டும்? | What should change so that young people can earn well in this district? | Open |
+
+V1 shows what people prefer, and V6 shows what they have done. Report both, because they may differ.
 
 ## Part B: people already in business
 
