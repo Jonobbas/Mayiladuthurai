@@ -71,9 +71,13 @@ State money is the realistic start and central money the second stage. The table
 | [Atal Incubation Centre](https://aim.gov.in/pdf/AIC-Guidelines-Final_24Nov-2023.pdf), NITI Aayog | Up to ₹5 crore, or ₹10 crore with labs, over 5 years | 5,000 sq ft (10,000 with labs). Private hosts need turnover at least equal to the grant | [Portal not open](https://aim.gov.in) |
 | [Atal Community Innovation Centre](https://aim.gov.in/pdf/Flag-O_Revised_ACIC_Guidelines_June-2022.pdf), NITI Aayog | Up to ₹2.5 crore over 5 years | 4,000 sq ft. Grant covers at most half the project cost | [Portal not open](https://aim.gov.in) |
 | [NIDHI-TBI](https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2018/05/2022042511.pdf), DST | Up to ₹15 crore over 5 years | At least 20,000 sq ft | A later goal, after i-TBI |
-| [CSR from companies](https://www.startupindia.gov.in/content/sih/en/reources/startup_india_notes/regulations_and_policies/corporate_social_responsibility_funding_incubators.html) | Negotiated | The incubator should be funded by the central or state government or a public agency | Open all year |
+| [CSR from companies](https://www.startupindia.gov.in/content/sih/en/reources/startup_india_notes/regulations_and_policies/corporate_social_responsibility_funding_incubators.html) | Negotiated | The incubator should be funded by the central or state government or a public agency | No fixed call. A new company needs a partner, see below |
 
 **Why the small state grant matters:** CSR rules recognise incubators that are government-funded. Even ₹7.5 lakh from StartupTN should therefore help open the door to CSR. Have a chartered accountant confirm this. ONGC, which operates at Kuthalam, is a logical first company to approach.
+
+**A new company cannot simply collect CSR money:** under the [CSR rules](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf), an independent not-for-profit that implements CSR projects needs three years of similar work and a CSR-1 registration. In the first year, route CSR through the host or another registered organisation that already qualifies.
+
+**Also check MSME ASPIRE:** this scheme funds livelihood incubators, which suit rural and fishing enterprises. Support is [up to ₹1 crore for machinery at a government host or ₹75 lakh at a private one, plus up to ₹1 crore for running costs](https://www.capeasy.in/schemes/livelihood-business-incubator-lbi-under-aspire/). The government reported [109 approved centres](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026626903401.pdf) in June 2026. Whether it accepts new applications is not confirmed.
 
 ### Money for the startups themselves
 
